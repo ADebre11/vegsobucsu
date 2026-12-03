@@ -16,6 +16,7 @@ const SITE_DATA = {
         { label: "Kezdőlap", href: "#hero-mount" },
         { label: "Bemutatkozás", href: "#about-mount" },
         { label: "Szolgáltatások", href: "#services-mount" },
+        { label: "Árak", href: "#pricing-mount" },
         { label: "Angyali üzenet", href: "#angelic-mount" },
         { label: "Blog", href: "#blog-mount" },
         { label: "Kapcsolat", href: "#contact-mount" },
@@ -101,6 +102,33 @@ const SITE_DATA = {
             ],
         },
     ],
+    pricing: {
+        eyebrow: "Személyre szabott díjazás",
+        title: "Szolgáltatások és árajánlat",
+        subtitleLines: [
+            "Minden búcsúszertartás egyedi, ezért nincs két egyforma megbízás és nincsenek sablonáras megoldások.",
+            "Új csomagajánlataim hamarosan érkeznek – addig bizalommal kérje személyre szabott árajánlatomat!",
+        ],
+        ctaEyebrow: "Egyedi ajánlatkérés",
+        ctaTitle: "Kérje egyedi, személyre szabott árajánlatomat most!",
+        ctaText:
+            "Adja meg a tervezett búcsúztatás főbb adatait az űrlapon, és mielőbb felveszem Önnel a kapcsolatot az egyedi ajánlattal.",
+        serviceTypes: [
+            "Polgári búcsúztatás (temető / ravatalozó)",
+            "Búcsúztatás szervezése (alternatív helyszín)",
+            "Búcsú a kiskedvenctől (kutya, cica)",
+            "Egyéb / Egyedi elképzelés",
+        ],
+        includedKicker: "Minden búcsúztatás tartalmazza",
+        included: [
+            "Előzetes, empatikus személyes vagy telefonos egyeztetés",
+            "Egyedi, az elhunyt életútját tükröző búcsúbeszéd megírása",
+            "Méltó, jól hallható és személyes lebonyolítás a helyszínen",
+            "Budapesten, Pest megyében és országosan rugalmas kiszállás",
+            "Igény esetén egyeztetés a zenékről, versekről és idézetekről",
+            "Teljes diszkréció, pontosság és lelki támogatás a család számára",
+        ],
+    },
     angelic: {
         eyebrow: "Lelki útravaló",
         title: "Angyali üzenet",
