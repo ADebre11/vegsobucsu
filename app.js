@@ -83,6 +83,8 @@
 
     function renderAbout() {
         const a = SITE_DATA.about;
+        const rawCallout = a.callout.replace(/^Fontos tudni:\s*/i, "");
+        const calloutText = rawCallout.charAt(0).toUpperCase() + rawCallout.slice(1);
         el("about-mount").innerHTML = `
             <div class="about-section section-pad">
                 <div class="container">
@@ -96,7 +98,7 @@
                             ${a.paragraphs.map((p) => `<p>${p}</p>`).join("")}
                             <div class="about-callout">
                                 <span class="about-callout-tag">Fontos tudni</span>
-                                <p>${a.callout.replace(/^Fontos tudni:\s*/i, "")}</p>
+                                <p>${calloutText}</p>
                             </div>
                         </div>
                     </div>

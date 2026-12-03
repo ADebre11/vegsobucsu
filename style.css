@@ -549,13 +549,24 @@ a {
 }
 
 .about-callout {
+    position: relative;
+    overflow: hidden;
     margin-top: 26px;
-    padding: 20px 24px;
+    padding: 20px 24px 20px 28px;
     border-radius: 16px;
-    background: linear-gradient(135deg, rgba(214, 147, 50, 0.16) 0%, rgba(255, 250, 240, 0.96) 100%);
-    border: 1.5px solid rgba(214, 147, 50, 0.65);
-    border-left: 6px solid var(--gold-dark);
-    box-shadow: 0 10px 26px rgba(173, 108, 22, 0.14);
+    background: linear-gradient(135deg, rgba(214, 147, 50, 0.14) 0%, rgba(255, 250, 240, 0.96) 100%);
+    border: 1.5px solid rgba(214, 147, 50, 0.55);
+    box-shadow: 0 10px 26px rgba(173, 108, 22, 0.12);
+}
+
+.about-callout::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 5px;
+    background: linear-gradient(180deg, var(--gold) 0%, var(--gold-dark) 100%);
 }
 
 .about-callout-tag {
