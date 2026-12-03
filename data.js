@@ -114,8 +114,8 @@ const SITE_DATA = {
         ctaText:
             "Adja meg a tervezett búcsúztatás főbb adatait az űrlapon, és mielőbb felveszem Önnel a kapcsolatot az egyedi ajánlattal.",
         serviceTypes: [
-            "Polgári búcsúztatás (temető / ravatalozó)",
-            "Búcsúztatás szervezése (alternatív helyszín)",
+            "Polgári búcsúztatás (temető, ravatalozó)",
+            "Polgári búcsúztatás (alternatív helyszín, rendezvényterem, stb.)",
             "Búcsú a kiskedvenctől (kutya, cica)",
             "Egyéb / Egyedi elképzelés",
         ],
